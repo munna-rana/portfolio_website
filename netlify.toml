@@ -1,0 +1,7 @@
+[build]
+  command = "npm run build"
+  # Angular's application builder writes static assets to <outputPath>/browser
+  publish = "dist/my-porfolio/browser"
+
+[[plugins]]
+  package = "@netlify/angular-runtime"
